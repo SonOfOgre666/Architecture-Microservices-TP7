@@ -1,0 +1,6 @@
+/home/SonOfOgre/Desktop/TP7/jaxrs/src/main/java/ma/ws/jaxrs/controllers/CompteRestJaxRSAPI.java
+/home/SonOfOgre/Desktop/TP7/jaxrs/src/main/java/ma/ws/jaxrs/entities/TypeCompte.java
+/home/SonOfOgre/Desktop/TP7/jaxrs/src/main/java/ma/ws/jaxrs/repositories/CompteRepository.java
+/home/SonOfOgre/Desktop/TP7/jaxrs/src/main/java/ma/ws/jaxrs/entities/Compte.java
+/home/SonOfOgre/Desktop/TP7/jaxrs/src/main/java/ma/ws/jaxrs/config/MyConfig.java
+/home/SonOfOgre/Desktop/TP7/jaxrs/src/main/java/ma/ws/jaxrs/JaxrsApplication.java
